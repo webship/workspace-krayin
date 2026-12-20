@@ -1,0 +1,13 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site, its admin at /admin.": ".ddev.site، ولوحة إدارته على /admin.",
+  "\"` runs Artisan in the web container,": "\"` يشغّل Artisan في حاوية الويب،",
+  "` says what the site is; `--run \"": "` يعرض ما هو الموقع؛ `--run \"",
+  "` sets up webship-js with the CRM step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات نظام إدارة العملاء؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-krayin-project.sh": "`bash cmd-krayin-project.sh",
+  "`bash cmd-tools-krayin-artisan.sh": "`bash cmd-tools-krayin-artisan.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a DDEV project of type laravel served by nginx (PHP 8.3, MariaDB, each container capped at 1 GB) at https://": "في مشروع DDEV من النوع laravel يخدمه nginx (PHP 8.3 وMariaDB، وكل حاوية محدودة بـ 1 GB) على https://",
+  "Krayin CRM": "Krayin CRM",
+  "A builder for sales sites of Krayin CRM (its release, with the test data and the default accounts), and its Artisan tool": "منشئ لمواقع المبيعات بنظام Krayin CRM (إصداره، مع بيانات الاختبار والحسابات الافتراضية)، وأداة Artisan الخاصة به"
+}
